@@ -1,0 +1,71 @@
+body { 
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    background-size: cover;
+    background-position: center;
+    background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+}
+
+/* المستطيل اللي يحيط بالفورم */
+.login-container {
+    background: rgba(17, 80, 122, 0.267); /* خلفية بيضا شبه شفافة */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(19, 121, 164, 0.795); /* ظل المستطيل */
+    text-align: center;
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+label { 
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+}
+
+input[type="text"], 
+input[type="password"] {
+    width: 280px;
+    padding: 10px;
+    border: 1px solid #cc1111;
+    border-radius: 30px;
+    font-size: 1em;
+    background: linear-gradient(to right, #ff7e5f, #feb47b); /* تعديل هنا */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #7611e1;
+    outline: none;
+}
+
+input[type="checkbox"] {
+    margin: 10px 0;
+}
+
+button {
+    background-color: #7611e1be;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #4cae4c;
+}
